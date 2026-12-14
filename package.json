@@ -15,9 +15,9 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20260711.1",
+    "@cloudflare/workers-types": "^5.20261209.1",
     "typescript": "^7.0.2",
-    "wrangler": "^4.110.0"
+    "wrangler": "^4.173.1"
   },
   "overrides": {
     "undici": "7.30.3"
